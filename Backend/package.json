@@ -1,0 +1,21 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "This is an just practice reference clone of linkedIn",
+  "keywords": [
+    "Full",
+    "Stck",
+    "Project"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "LinkedInclone"
+  },
+  "license": "ISC",
+  "author": "Radhika Sharana",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
